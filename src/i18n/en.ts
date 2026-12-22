@@ -68,13 +68,9 @@ export const en: Dict = {
     viewProjects: 'View projects',
     photoAlt: 'Matvey Yumin',
     backName: 'Matvey Yumin — Fullstack Developer',
-    backTitle: 'I can help with:',
-    backList: [
-      'Taking features all the way to production',
-      'API integrations and a custom backend (Next.js, PostgreSQL)',
-      'Fixing bugs and unstable behavior',
-      'Frontend maintenance and performance work',
-    ],
+    backTitle: 'Resume',
+    resumeRu: 'Resume in Russian',
+    resumeEn: 'Resume in English',
   },
 
   about: {

@@ -35,11 +35,26 @@ export function HeroSection() {
               <div className={`${styles.panel} ${styles.panelFace}`}>
                 <div className={styles.panelName}>{t.hero.backName}</div>
                 <div className={styles.panelTitle}>{t.hero.backTitle}</div>
-                <ul className={styles.list}>
-                  {t.hero.backList.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
+                <div className={styles.resumeLinks}>
+                  <a
+                    className={styles.resumeLink}
+                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_RU.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>{t.hero.resumeRu}</span>
+                    <span aria-hidden="true">PDF ↗</span>
+                  </a>
+                  <a
+                    className={styles.resumeLink}
+                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_EN.pdf`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>{t.hero.resumeEn}</span>
+                    <span aria-hidden="true">PDF ↗</span>
+                  </a>
+                </div>
               </div>
             }
           />

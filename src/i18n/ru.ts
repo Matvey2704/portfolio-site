@@ -66,13 +66,9 @@ export const ru = {
     viewProjects: 'Посмотреть проекты',
     photoAlt: 'Матвей Юмин',
     backName: 'Матвей Юмин — Fullstack Developer',
-    backTitle: 'Могу помочь с:',
-    backList: [
-      'Довожу фичи до продакшена',
-      'Интеграции API и собственный бэкенд (Next.js, PostgreSQL)',
-      'Исправление багов и нестабильного поведения',
-      'Поддержка и ускорение фронтенда',
-    ],
+    backTitle: 'Резюме',
+    resumeRu: 'Резюме на русском',
+    resumeEn: 'Resume in English',
   },
 
   about: {

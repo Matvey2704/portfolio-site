@@ -15,27 +15,25 @@ export function FlipCard({ front, back, className = '' }: FlipCardProps) {
   return (
     <div
       className={`${styles.scene} ${className}`}
-      onClick={() => setFlipped((v) => !v)}
-      role="button"
-      tabIndex={0}
-      aria-pressed={flipped}
-      aria-label={t.flip.aria}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault()
-          setFlipped((v) => !v)
-        }
+      onClick={(event) => {
+        if ((event.target as HTMLElement).closest('a')) return
+        setFlipped((value) => !value)
       }}
     >
       <div className={`${styles.card} ${flipped ? styles.flipped : ''}`}>
-        <div className={`${styles.face} ${styles.front}`}>{front}</div>
-        <div className={`${styles.face} ${styles.back}`}>{back}</div>
+        <div className={`${styles.face} ${styles.front}`} inert={flipped}>{front}</div>
+        <div className={`${styles.face} ${styles.back}`} inert={!flipped}>{back}</div>
       </div>
 
-      <div className={styles.hint} aria-hidden="true">
-        <span className={styles.hintIcon}>⟳</span>
+      <button
+        type="button"
+        className={styles.hint}
+        aria-label={t.flip.aria}
+        aria-pressed={flipped}
+      >
+        <span className={styles.hintIcon} aria-hidden="true">⟳</span>
         {flipped ? t.flip.back : t.flip.hint}
-      </div>
+      </button>
     </div>
   )
 }
