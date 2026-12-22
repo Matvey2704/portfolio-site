@@ -94,17 +94,40 @@
   border-bottom: 1px solid var(--border);
 }
 
-.list {
-  margin: 0;
-  padding-left: 18px;
-  color: var(--muted);
+.resumeLinks {
   display: grid;
   gap: 10px;
+  margin-bottom: 48px;
 }
 
-.list li::marker {
-  color: var(--accent);
+.resumeLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  color: var(--text-h);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius, 10px);
+  text-decoration: none;
+
+  &:hover {
+    border-color: var(--accent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  span:last-child {
+    flex-shrink: 0;
+    color: var(--accent);
+    font-size: 12px;
+  }
 }
+
 .photoFace {
   width: 100%;
   height: 100%;
@@ -143,7 +166,7 @@
     @include w.raised;
   }
 
-  .list {
+  .resumeLink {
     color: #000;
   }
 
@@ -213,7 +236,7 @@
     border-bottom: 2px dashed a.$ink;
   }
 
-  .list {
+  .resumeLink {
     color: a.$ink;
   }
 

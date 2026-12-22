@@ -14,8 +14,8 @@ type ExperienceType = 'gf-digital' | 'autorena' | 'aquaopt' | 'projects'
 const experience: { id: ExperienceType; tags: string[] }[] = [
   { id: 'gf-digital', tags: ['React', 'TanStack Router', 'TypeScript', 'Tailwind CSS'] },
   { id: 'autorena', tags: ['React', 'TypeScript', 'Redux Toolkit', 'REST API'] },
-  { id: 'aquaopt', tags: ['CS-Cart', 'PHP', 'MySQL', 'SQL'] },
-  { id: 'projects', tags: ['Next.js', 'Prisma', 'Vue 3', 'TypeScript'] },
+  { id: 'aquaopt', tags: ['CS-Cart', 'PHP', 'MySQL', 'Python', 'Bash'] },
+  { id: 'projects', tags: ['React', 'FastAPI', 'Next.js', 'Vue 3', 'Codex'] },
 ]
 
 export function ExperienceSection() {
@@ -46,6 +46,8 @@ export function ExperienceSection() {
 
                     <span className={styles.type}>{item.type}</span>
                   </div>
+
+                  <p className={styles.period}>{item.period}</p>
 
                   <p className={styles.description}>{item.description}</p>
 

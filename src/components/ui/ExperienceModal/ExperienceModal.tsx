@@ -12,9 +12,9 @@ type Props = {
 
 const technologies: Record<ExperienceType, string[]> = {
   'gf-digital': ['React', 'TanStack Router', 'TypeScript', 'Tailwind CSS', 'Git'],
-  autorena: ['React', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'REST API', 'Docker', 'Git'],
-  aquaopt: ['CS-Cart', 'PHP', 'MySQL', 'SQL', 'Redis', 'Git'],
-  projects: ['React', 'Next.js', 'TypeScript', 'Prisma', 'React Query'],
+  autorena: ['React', 'Vue', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'REST API', 'Jest', 'React Testing Library', 'Docker', 'Git'],
+  aquaopt: ['CS-Cart', 'PHP 8', 'Python', 'MySQL / InnoDB', 'PHP-FPM', 'Redis', 'APCu', 'Linux', 'Bash', 'Cron', 'GD', 'SSH', 'Codex'],
+  projects: ['React', 'Vue 3', 'Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Prisma', 'SQLAlchemy', 'Codex'],
 }
 
 export function ExperienceModal({ open, type, onClose }: Props) {
@@ -34,7 +34,7 @@ export function ExperienceModal({ open, type, onClose }: Props) {
 
         <h2 className={styles.title}>{item.title}</h2>
 
-        <p className={styles.role}>{item.role}</p>
+        <p className={styles.role}>{item.role}<br />{item.period}</p>
 
         <div className={styles.block}>
           <h3>{m.about}</h3>
