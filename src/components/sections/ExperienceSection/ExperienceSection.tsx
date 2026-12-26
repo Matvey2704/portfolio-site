@@ -9,12 +9,13 @@ import { Carousel } from '../../common/Carousel/Carousel'
 import { useLanguage } from '../../../i18n/useLanguage'
 import styles from './ExperienceSection.module.scss'
 
-type ExperienceType = 'gf-digital' | 'autorena' | 'aquaopt' | 'projects'
+type ExperienceType = 'gf-digital' | 'autorena' | 'aquaopt' | 'projects' | 'ai-automation'
 
 const experience: { id: ExperienceType; tags: string[] }[] = [
   { id: 'gf-digital', tags: ['React', 'TanStack Router', 'TypeScript', 'Tailwind CSS'] },
   { id: 'autorena', tags: ['React', 'TypeScript', 'Redux Toolkit', 'REST API'] },
   { id: 'aquaopt', tags: ['CS-Cart', 'PHP', 'MySQL', 'Python', 'Bash'] },
+  { id: 'ai-automation', tags: ['Python', 'GPT API', 'GitLab', 'Telegram', 'Codex'] },
   { id: 'projects', tags: ['React', 'FastAPI', 'Next.js', 'Vue 3', 'Codex'] },
 ]
 

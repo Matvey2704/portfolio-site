@@ -70,14 +70,14 @@ export const en: Dict = {
     paragraphs: [
       'I’m Matvey Yumin, a full-stack developer based in Perm, Russia, with 3 years of experience. I build web applications and develop existing products, from the interface and API to the database, deployment and maintenance.',
       'I enjoy understanding how a product works as a whole. My work combines experience in a product team, a web studio and online-store maintenance: I develop new features, investigate failures and automate routine tasks.',
-      'I use Codex and Claude Code and review code changes, tests and application behavior. I value clear solutions, maintainable code and results that can be verified.',
+      'I use Codex and Claude Code and review code changes, tests and application behavior. I build AI tools for business research and website audits with GPT, GitLab notifications in Telegram and chat-based agent control. I value clear solutions, maintainable code and results that can be verified.',
     ],
     stackAria: 'Stack',
   },
   experience: {
     eyebrow: 'Experience',
     title: 'Product development and maintenance experience',
-    desc: 'A web studio, a product team and production e-commerce. See details for dates and my contribution.',
+    desc: 'A web studio, a product team, production e-commerce and AI automation. See details for dates and my contribution.',
     carouselAria: 'Work experience',
     more: 'Details',
     items: {
@@ -96,7 +96,7 @@ export const en: Dict = {
         period: 'June 2024 — January 2026',
       },
       aquaopt: {
-        company: 'AquaOpt',
+        company: 'AqulaOpt',
         role: 'Fullstack Developer',
         type: 'E-commerce',
         description: 'Resolved causes of hangs lasting up to 45 seconds and reduced TTFB from 3.8 seconds to about 1 second. Protected forms from spam and automated image processing; free disk space grew from ~14 to 67 GB.',
@@ -108,6 +108,13 @@ export const en: Dict = {
         type: 'Personal and client work',
         description: 'Wishly — React + FastAPI; DevSpace — Next.js + PostgreSQL; Users Dashboard — a client Vue panel for 2,500+ users. SherpaHR — AI-assisted development with code and test verification.',
         period: 'Personal and client projects',
+      },
+      'ai-automation': {
+        company: 'AI and automation',
+        role: 'Fullstack Developer / AI-assisted development',
+        type: 'Personal tools',
+        description: 'A Python lead finder with GPT and maps APIs: about 10 hours to build and approximately 3–6 hours saved on manual research. GitLab → Telegram → AI agent: task notifications and work started on my instruction.',
+        period: 'Practical automation projects',
       },
     },
   },
@@ -149,7 +156,7 @@ export const en: Dict = {
         period: 'June 2024 — January 2026',
       },
       aquaopt: {
-        title: 'AquaOpt',
+        title: 'AqulaOpt',
         role: 'Fullstack Developer',
         about: 'Maintenance of a production CS-Cart store across frontend, PHP, MySQL, server diagnostics and automation. Worked with legacy code and around 140 undocumented third-party modules.',
         tasks: [
@@ -181,6 +188,19 @@ export const en: Dict = {
         ],
         period: 'Personal and client projects',
       },
+      'ai-automation': {
+        title: 'AI development and automation',
+        role: 'Fullstack Developer / AI-assisted development',
+        about: 'Personal tools for prospective-client research and AI-agent task management. I automate information collection while retaining control over when implementation begins.',
+        tasks: [
+          'Built a Python tool for finding small businesses in three selected regions: maps API integration, website checks, contact collection and outreach drafts through the GPT API.',
+          'The lead finder took about 10 hours to build, including maps API troubleshooting, and saves approximately 3–6 hours of manual research.',
+          'Connected a GitLab board to Telegram so new tasks arrive automatically with their details in a personal chat.',
+          'Organized chat-based AI-agent control: I read the task and choose to start implementation or audit it first; the decision to begin remains with me.',
+          'In SherpaHR, directed Codex through 15 sequential tasks P001–P015, scoped changes and checked code, SQL, tests and user flows. Changes delivered in a PR; validation included 69 API tests and 11/11 UI tests.',
+        ],
+        period: 'Personal tools and practical projects',
+      },
     },
   },
   problems: {
@@ -199,7 +219,7 @@ export const en: Dict = {
       },
       {
         title: 'Diagnostics and performance',
-        desc: 'I investigate hangs across code, queries and server configuration. At AquaOpt, I reduced key-page TTFB from 3.8 seconds to about 1 second and resolved recurring hangs.',
+        desc: 'I investigate hangs across code, queries and server configuration. At AqulaOpt, I reduced key-page TTFB from 3.8 seconds to about 1 second and resolved recurring hangs.',
       },
       {
         title: 'Existing products and legacy systems',
@@ -207,11 +227,11 @@ export const en: Dict = {
       },
       {
         title: 'Automation of routine tasks',
-        desc: 'I write scripts for image processing, data cleanup and monitoring, with validation, logging, backups and rollback.',
+        desc: 'I automate business research, website audits, image processing and monitoring. A GPT-powered lead finder saves approximately 3–6 hours of manual prospect research.',
       },
       {
         title: 'AI-assisted development with verification',
-        desc: 'I scope tasks for Codex and Claude Code and review code changes, tests and user flows. In SherpaHR, I delivered features and fixes in a pull request.',
+        desc: 'I scope tasks for Codex and Claude Code and verify code, tests and user flows. I connected GitLab to Telegram to receive tasks in chat and decide when the agent starts work.',
       },
     ],
   },
@@ -309,7 +329,7 @@ export const en: Dict = {
         result: 'Created a website to present experience, projects and contacts.',
       },
       aquaopt: {
-        title: 'AquaOpt — stability and performance',
+        title: 'AqulaOpt — stability and performance',
         kind: 'Commercial case · CS-Cart',
         desc: 'Investigated store hangs lasting up to 45 seconds and issues in MySQL and PHP-FPM. Optimizations reduced key-page TTFB from 3.8 seconds to about 1 second.',
         task: 'Find the causes of recurring production-store hangs and reduce response times on key pages.',
@@ -323,7 +343,7 @@ export const en: Dict = {
         note: 'Commercial project. Source code and demo are not published under NDA.',
       },
       automation: {
-        title: 'AquaOpt — image-processing automation',
+        title: 'AqulaOpt — image-processing automation',
         kind: 'Commercial case · automation',
         desc: 'Reworked PNG-to-WebP conversion and duplicate handling for 1C image imports. Added validation, quarantine and rollback; free space grew from ~14 to 67 GB across the overall work.',
         task: 'Rework image processing and obsolete-file cleanup while keeping database records consistent and preserving recovery options.',
@@ -350,6 +370,33 @@ export const en: Dict = {
         result: 'Changes delivered in a pull request. Validation: 69 API tests, 11/11 UI tests, a Docker build and a manual user flow.',
         note: 'My contribution: agent task management, review and result verification. Implementation was performed with Codex.',
       },
+      leadfinder: {
+        title: 'AI-powered business lead finder and website audit',
+        kind: 'Personal automation tool',
+        desc: 'A Python tool for finding small businesses in three selected regions: checks websites, collects contact details and uses GPT to draft an initial outreach message.',
+        task: 'Automate prospective-client research and initial website checks to reduce manual work finding suitable businesses.',
+        contribution: [
+          'Built business search across three selected regions using a maps API.',
+          'Added checks for website presence and condition, and contact-detail collection.',
+          'Integrated the GPT API to draft an initial outreach message.',
+          'Troubleshot the maps API integration; development took about 10 hours.',
+        ],
+        result: 'Based on practical use, the tool saves approximately 3–6 hours of manual research for suitable businesses.',
+        note: 'Python · GPT API · Maps API. Generated messages are outreach drafts.',
+      },
+      'gitlab-agent': {
+        title: 'GitLab → Telegram → AI agent',
+        kind: 'Workflow automation',
+        desc: 'Connected a GitLab board to a personal Telegram chat: new tasks arrive with their details, and I decide whether to start agent work or audit the task first.',
+        task: 'Receive new GitLab tasks in Telegram and control the AI agent’s next step from the chat.',
+        contribution: [
+          'Gave the AI agent access to the GitLab task board and connected the workflow to a Telegram chat.',
+          'Set up automatic notifications containing the details of new tasks.',
+          'Organized chat-based control: instruct the agent to start, or have it wait for my decision and audit the task.',
+        ],
+        result: 'New tasks arrive in Telegram automatically. I retain the decision to begin implementation; the agent waits for my instruction.',
+        note: 'GitLab · Telegram · AI agent. Receiving a task and starting implementation are separate steps.',
+      },
     },
     details: 'Details',
     taskLabel: 'Task',
@@ -375,7 +422,7 @@ export const en: Dict = {
     progressTitle: 'Development and maintenance',
     progress: [
       'Marketing website — GF Digital',
-      'Production store — AquaOpt',
+      'Production store — AqulaOpt',
       'Further development of personal full-stack projects',
     ],
     plannedTitle: 'Planned',
@@ -461,8 +508,8 @@ export const en: Dict = {
         tags: [
           'CS-Cart',
           'OpenCart',
+          'WordPress',
           'Yii2',
-          'Telegram Bot API',
         ],
       },
       {
@@ -486,7 +533,7 @@ export const en: Dict = {
         ],
       },
       {
-        title: 'Code quality and AI',
+        title: 'Code quality',
         tags: [
           'Jest',
           'Vitest',
@@ -494,8 +541,17 @@ export const en: Dict = {
           'ESLint',
           'Prettier',
           'Chrome DevTools',
+        ],
+      },
+      {
+        title: 'AI and automation',
+        tags: [
           'Codex',
           'Claude Code',
+          'GPT API',
+          'Maps API',
+          'GitLab',
+          'Telegram Bot API',
         ],
       },
     ],
@@ -509,6 +565,8 @@ export const en: Dict = {
       'Automation with backups, logging and rollback',
       'Scoped AI-agent tasks, diff review and result verification',
       'SBP payment integration and QR code generation',
+      'Business research and website audits with a maps API, and GPT-generated outreach drafts',
+      'GitLab → Telegram notifications and AI-agent work started on my instruction',
     ],
     basicTitle: 'Basic experience',
     basic: [
