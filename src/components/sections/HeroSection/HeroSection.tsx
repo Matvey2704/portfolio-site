@@ -38,7 +38,7 @@ export function HeroSection() {
                 <div className={styles.resumeLinks}>
                   <a
                     className={styles.resumeLink}
-                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_RU.pdf`}
+                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_v18_RU.pdf`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -47,7 +47,7 @@ export function HeroSection() {
                   </a>
                   <a
                     className={styles.resumeLink}
-                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_EN.pdf`}
+                    href={`${import.meta.env.BASE_URL}resumes/Matvey_Yumin_Resume_v18_EN.pdf`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

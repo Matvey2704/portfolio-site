@@ -2,7 +2,7 @@ import { createPortal } from 'react-dom'
 import { useLanguage } from '../../../i18n/useLanguage'
 import styles from './ExperienceModal.module.scss'
 
-type ExperienceType = 'gf-digital' | 'autorena' | 'aquaopt' | 'projects'
+type ExperienceType = 'gf-digital' | 'autorena' | 'aquaopt' | 'projects' | 'ai-automation'
 
 type Props = {
   open: boolean
@@ -14,6 +14,7 @@ const technologies: Record<ExperienceType, string[]> = {
   'gf-digital': ['React', 'TanStack Router', 'TypeScript', 'Tailwind CSS', 'Git'],
   autorena: ['React', 'Vue', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'REST API', 'Jest', 'React Testing Library', 'Docker', 'Git'],
   aquaopt: ['CS-Cart', 'PHP 8', 'Python', 'MySQL / InnoDB', 'PHP-FPM', 'Redis', 'APCu', 'Linux', 'Bash', 'Cron', 'GD', 'SSH', 'Codex'],
+  'ai-automation': ['Python', 'GPT API', 'Maps API', 'GitLab', 'Telegram', 'Codex', 'Claude Code'],
   projects: ['React', 'Vue 3', 'Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Prisma', 'SQLAlchemy', 'Codex'],
 }
 
